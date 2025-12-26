@@ -1,0 +1,7 @@
+{
+  "name": "AI Weather Tracker",
+  "description": "A sophisticated weather forecasting application powered by Gemini 2.5 Flash with real-time Google Search grounding for pinpoint accuracy and AI-driven lifestyle recommendations.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
